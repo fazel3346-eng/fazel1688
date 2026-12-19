@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fazel1688 — سایت‌های من</title>
+    <meta
+      name="description"
+      content="مدیریت پروژه‌های ذخیره‌شده در Fazel1688؛ فیلتر، ویرایش، کپی لینک و انتشار سایت‌های شما."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page="projects">
+    <div class="page-shell">
+      <!-- Top Navigation (Matches desktop & mobile Stitch designs) -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="index.html" class="brand-link">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+            </span>
+            <span class="brand-title">Fazel1688</span>
+          </a>
+
+          <nav class="header-nav" aria-label="منوی اصلی">
+            <span class="nav-link is-active desktop-only" style="display:inline-flex">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>
+              <span>سایت‌های من</span>
+            </span>
+            <a href="index.html" class="btn btn-primary">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+              <span>ساخت سایت جدید</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="container main-content" style="padding-top:32px;gap:24px">
+        <section class="page-heading-row reveal">
+          <div style="display:flex;flex-direction:column;gap:4px">
+            <h1 class="page-title">سایت‌های من</h1>
+            <p class="page-subtitle">
+              هر سایت به‌صورت جداگانه ذخیره شده است. می‌توانید هر پروژه را ویرایش، بازسازی یا با
+              لینک اختصاصی منتشر کنید.
+            </p>
+          </div>
+
+          <div class="tablist" role="tablist" aria-label="فیلتر وضعیت سایت‌ها">
+            <button type="button" role="tab" class="tab-btn filter-tab" data-filter="all" aria-selected="true">
+              همه سایت‌ها (<span id="count-all">۴</span>)
+            </button>
+            <button type="button" role="tab" class="tab-btn filter-tab" data-filter="published" aria-selected="false">
+              منتشر شده (<span id="count-published">۲</span>)
+            </button>
+            <button type="button" role="tab" class="tab-btn filter-tab" data-filter="draft" aria-selected="false">
+              پیش‌نویس (<span id="count-draft">۲</span>)
+            </button>
+          </div>
+        </section>
+
+        <section id="projects-grid" class="projects-grid reveal reveal-delay-1"></section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span>© ۱۴۰۵ Fazel1688 — سایت‌ساز هوشمند چندصفحه‌ای</span>
+          <div class="footer-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="studio.html">استودیو پیش‌نمایش</a>
+            <a href="products.html">محصولات</a>
+            <a href="about.html">درباره ما</a>
+            <a href="contact.html">تماس با ما</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

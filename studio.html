@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fazel1688 — پیش‌نمایش و انتشار سایت</title>
+    <meta
+      name="description"
+      content="استودیوی پیش‌نمایش زنده، ویرایش سریع صفحات و انتشار مستقیم سایت در Fazel1688."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page="studio">
+    <div class="page-shell">
+      <!-- Studio Top Bar -->
+      <header class="site-header">
+        <div class="header-inner" style="padding-inline:20px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:12px;min-width:0">
+            <a href="index.html" class="brand-link">
+              <span class="brand-mark" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+              </span>
+              <span class="brand-title">Fazel1688</span>
+            </a>
+
+            <span class="header-divider" aria-hidden="true"></span>
+
+            <div class="header-project-meta">
+              <span id="studio-project-title" class="header-project-title">فروشگاه پوشاک مهتاب</span>
+              <span class="header-autosave">· ذخیره خودکار</span>
+            </div>
+          </div>
+
+          <!-- Dynamic Page Switcher Tabs -->
+          <div id="studio-page-tabs" class="tablist" role="tablist" aria-label="صفحات ساخته‌شده"></div>
+
+          <!-- Primary Actions -->
+          <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+            <a href="projects.html" class="btn btn-outline">سایت‌های من</a>
+            <button id="publish-site-btn" type="button" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/></svg>
+              <span>انتشار سایت من</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Studio Workspace -->
+      <div class="studio-workspace">
+        <!-- Right AI Rail (RTL first column) -->
+        <aside class="studio-rail">
+          <div class="studio-rail-top">
+            <div class="studio-rail-head">
+              <h2 class="studio-rail-title">ویرایش با هوش مصنوعی</h2>
+              <span id="studio-page-count" class="studio-page-count">۴ صفحه متصل</span>
+            </div>
+
+            <div id="studio-chat-history" class="chat-history"></div>
+
+            <div class="quick-edits">
+              <span class="section-subtitle">پیشنهاد تغییر سریع:</span>
+              <div id="studio-quick-chips" class="quick-edits-row"></div>
+            </div>
+          </div>
+
+          <div class="studio-edit-form">
+            <label for="edit-prompt-input" class="form-label">درخواست تغییر جدید</label>
+            <textarea
+              id="edit-prompt-input"
+              rows="3"
+              class="field-textarea"
+              placeholder="مثلاً: بنر تخفیف فصل اضافه کن، رنگ سایت را آبی کن یا ساعات کاری را تغییر بده..."
+            ></textarea>
+            <button id="apply-edit-btn" type="button" class="btn btn-secondary btn-full">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/></svg>
+              <span>اعمال تغییر</span>
+            </button>
+          </div>
+        </aside>
+
+        <!-- Wide Live Preview Area -->
+        <main class="studio-canvas-area">
+          <div class="browser-frame">
+            <!-- Browser Preview Chrome -->
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+
+              <div class="browser-address">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span id="preview-url-bar" class="mono ltr-text truncate">mahtab-style.fazel1688.ir/</span>
+              </div>
+
+              <div class="browser-chrome-actions">
+                <button id="download-html-btn" type="button" class="btn btn-outline btn-sm">
+                  دانلود HTML
+                </button>
+                <span class="browser-live-label">پیش‌نمایش زنده</span>
+              </div>
+            </div>
+
+            <!-- Generated Site Inner Header -->
+            <div class="preview-site-header">
+              <button id="preview-site-brand" type="button" class="preview-site-brand">فروشگاه پوشاک مهتاب</button>
+              <nav id="preview-site-nav" class="preview-site-nav" aria-label="منوی سایت ساخته‌شده"></nav>
+            </div>
+
+            <!-- Active Generated Page Content -->
+            <div id="preview-page-root" class="preview-page"></div>
+
+            <!-- Generated Site Footer -->
+            <div class="preview-site-footer">
+              <span>تمام حقوق متعلق به <strong id="preview-footer-name">فروشگاه پوشاک مهتاب</strong> است.</span>
+              <span id="preview-footer-host" class="mono ltr-text" style="color:var(--color-secondary)">mahtab-style.fazel1688.ir</span>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Publish Modal -->
+    <div id="publish-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="publish-modal-title">
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <div class="modal-kicker">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              <span>انتشار واقعی انجام شد</span>
+            </div>
+            <h2 id="publish-modal-title" class="modal-title">سایت شما روی اینترنت منتشر شد!</h2>
+            <p class="modal-desc">
+              لینک اختصاصی سایت شما آماده است؛ می‌توانید آن را کپی کنید، فایل HTML مستقل را دانلود
+              کنید یا نسخه زنده را باز کنید.
+            </p>
+          </div>
+          <button id="close-modal-btn" type="button" class="btn-icon" aria-label="بستن پنجره">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="url-bar-box">
+          <span id="published-link-text" class="mono ltr-text truncate">https://mahtab-style.fazel1688.ir</span>
+        </div>
+
+        <div class="modal-footer">
+          <button id="modal-download-btn" type="button" class="btn btn-outline">دانلود HTML</button>
+          <button id="copy-link-btn" type="button" class="btn btn-soft"><span>کپی لینک</span></button>
+          <a id="modal-open-site-btn" href="products.html" class="btn btn-primary">
+            <span>باز کردن سایت</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
